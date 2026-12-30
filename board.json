@@ -1,0 +1,6 @@
+{
+  "id": "raspberrypi.pico",
+  "version": "1.0.0",
+  "app": ">=1.6.0",
+  "author": "O Bricks"
+}
